@@ -9,8 +9,8 @@ function Home() {
 
       <section className="hero">
         <div className="hero-copy">
-          <span className="eyebrow">For the queen of my heart</span>
-          <h1>Happy Birthday, My Queen 👑</h1>
+          <span className="eyebrow">For the queen of my heart.  EMAN USMAN</span>
+          <h1>Happy Birthday, My Queen 👑 Eman❤️</h1>
           <p>
             Every day with you turns into a beautiful memory. Here is a little celebration of
             our love, our laughter, and the life we share.

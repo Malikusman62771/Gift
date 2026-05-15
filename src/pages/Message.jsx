@@ -3,7 +3,13 @@ import { useEffect, useState } from 'react'
 const messageText = `My love, every day with you feels beautiful.
 Your smile makes my world brighter.
 I promise to always stand beside you,
-support you, and love you forever ❤️`
+support you, and love you forever ❤️,
+Thank you for being the amazing person you are.
+Happy Birthday, my queen! 👑
+From your loving husband.
+ I love you more than words can say!
+ Your Husband  Malik Usman ❤️`
+
 
 const loveReasons = [
   'You make ordinary days magical.',
